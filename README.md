@@ -4,9 +4,11 @@ A responsive, browser-only prototype with separate customer and administrator da
 
 ## Public preview
 
-After the GitHub Pages deployment completes, the site will be available at:
+After GitHub Pages deploys and the domain's DNS is configured, the site will be available at:
 
-https://tom56677.github.io/tradevex-demo/
+https://www.tradevexx.com/
+
+At your DNS provider, add a CNAME record with host `www` pointing to `tom56677.github.io`.
 
 ## Run locally
 
